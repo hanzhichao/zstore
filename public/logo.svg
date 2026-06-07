@@ -1,0 +1,13 @@
+<svg viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- White rounded-square background (macOS app-icon shape) -->
+  <rect width="1024" height="1024" rx="225" fill="white"/>
+  <!-- Z letterform — bold geometric, perfectly centered -->
+  <!-- Top bar -->
+  <rect x="174" y="205" width="676" height="135" fill="black"/>
+  <!-- Diagonal (same visual weight as bars) -->
+  <polygon points="564,340 850,340 460,684 174,684" fill="black"/>
+  <!-- Bottom bar -->
+  <rect x="174" y="684" width="676" height="135" fill="black"/>
+  <!-- "store" dot accent below Z -->
+  <circle cx="512" cy="868" r="32" fill="black" opacity="0.9"/>
+</svg>
